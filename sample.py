@@ -1,2 +1,2 @@
 def sample():
-  print("hello everyone")
+  print("hello gopika")
